@@ -44,7 +44,9 @@ feeds:
   url: "https://feed.podbean.com/agentsofdev/feed.xml"
   spotify_url: "https://open.spotify.com/show/1idfgMO54uCpNI2s41boqu"
 
-
+- name: The Startup Ideas Podcast
+  url: "https://rss2.flightcast.com/ordbkg8yojpehffas7vr7qpc.xml"
+  spotify_url: "https://open.spotify.com/show/6aB0v6amo3a8hgTCjlTlvh"
 # =========================
 # Hebrew AI Developer Podcasts
 # =========================
@@ -62,17 +64,10 @@ feeds:
   url: ""
   spotify_url: "https://open.spotify.com/show/0gwTvWoADKBDcacHdODku5"
 
-- name: "בונים בית"
-  url: "https://feed.podbean.com/bonimbayit/feed.xml"
-
 - name: "השקעות למתחילים - סטפק & רבינוביץ"
   url: "https://feeds.transistor.fm/78de6a96-5902-4320-ae28-409bd1858168"
   spotify_url: "https://open.spotify.com/show/3mtVeLEN5ymtWdfzDAlQbt"
 
-
-- name: מנועי הכסף
-  url: "https://www.omnycontent.com/d/playlist/178d72a7-a889-4132-8008-a5cc014ed109/874bd0b7-699f-41ce-bb29-a96f00acd9c5/e187fae7-3db8-4cde-8b39-a96f00cd338c/podcast.rss"
-  spotify_url: "https://open.spotify.com/show/3wjWZWBm6DK6Qim3uDRUmd"
 
 - name: הפודקאסט של גיא קצוביץ'
   url: "https://www.omnycontent.com/d/playlist/902d1357-9cc1-4670-a7d8-aa7800c5719a/4cec51c6-1ef9-496b-8302-aa7800d45320/f059ccb3-e0c5-4d56-9900-aa7800d4532a/podcast.rss"
