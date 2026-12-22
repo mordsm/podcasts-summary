@@ -1,0 +1,27 @@
+Feed: Creative Channel
+Episode: I Built a Drone Using DJI Parts and a 3D-Printed Aether Frame - Will It Fly ?
+Method: description
+Language: en
+Words: 157
+URL: https://www.youtube.com/watch?v=l502kRssLu0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+What happens when you take apart a DJI Avata 3.5 and rebuild it using a completely different 3D-printed frame?
+
+In this video, I decided to give my DJI Avata 3.5 a complete makeover using the Aether 3D model and turn it into a custom-built FPV drone.
+
+I'll take you through the entire process, from 3D printing the new frame and dismantling the original DJI Avata 3.5 to relocating the electronics, camera, motors, and battery, putting everything back together, and getting it ready for its first flight.
+
+But there's one big question…
+
+Will the original DJI flight controller be able to handle a completely different frame? Will this custom-built drone actually fly?
+
+Join me for the full build and the first flight test to find out!
+
+If you enjoy DIY projects, 3D printing, engineering, and experimenting with technology, subscribe to Creative Channel for more projects like this.
+
+Thanks for watching!
+
+#DJIAvata #3DPrinting #Aether #DIYDrone #FPV #DroneBuild #Engineering #CreativeChannel
