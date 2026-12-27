@@ -1,0 +1,20 @@
+Feed: Creative Channel
+Episode: Anker Prime 250W Teardown: Why Was This Power Bank Scrapped ?
+Method: description
+Language: en
+Words: 161
+URL: https://www.youtube.com/watch?v=7b0aQGJAjrA
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+I got my hands on an Anker Prime A1340 250W power bank (27,650mAh) that had been marked as scrap, with all three USB ports deliberately destroyed.
+
+- This power bank was already marked for scrap when I got my hands on it. I don’t know exactly where it came from or why it was scrapped. In this video, I’m taking it apart to see how it’s built and find out if I can bring it back to life.
+
+In this video, I tear it down to explore its internal design, battery pack, circuit boards, and thermal management. I also attempt to repair it by replacing both USB-C ports and the USB-A port, testing its USB PD capabilities and investigating an unexpected undervoltage protection (UVP) error.
+
+Can this premium power bank still be saved, or is it destined for the e-waste pile? Let me know what you think in the comments!
+
+Thanks for watching !
+#AnkerPrime #Anker #PowerBank #Teardown #ElectronicsRepair #EWaste #USBPD
