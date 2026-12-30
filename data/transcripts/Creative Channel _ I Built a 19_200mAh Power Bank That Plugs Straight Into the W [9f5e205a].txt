@@ -1,0 +1,21 @@
+Feed: Creative Channel
+Episode: I Built a 19,200mAh Power Bank That Plugs Straight Into the Wall !
+Method: description
+Language: en
+Words: 121
+URL: https://www.youtube.com/watch?v=NRSjqqqb2PA
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+No Charger, No Extra Cables! DIY 19,200mAh Power Bank with a Built-In Wall Plug
+
+In this video, I’m building a 19,200mAh power bank with 22.5W fast charging using four LiitoKala 21700 lithium-ion cells, each rated at 4,800mAh.
+
+What makes this power bank special is its built-in 220V wall charger, integrated USB-C and Lightning cables, color TFT display, and two-way USB-C fast charging. It’s a handy all-in-one solution for traveling without carrying extra chargers or cables.
+
+I’ll also test its actual power output, supported fast charging protocols, voltage ripple, and charging performance with a Samsung Galaxy S25 Ultra.
+
+Can this DIY power bank really deliver the advertised 22.5W? Let’s find out!
+
+#DIY #PowerBank #CreativeChannel #DIYE lectronics #BatteryPack #FastCharging #USBTypeC #LithiumBattery #Electronics #DIYProjects
