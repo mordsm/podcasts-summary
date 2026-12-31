@@ -1,0 +1,50 @@
+Feed: Creative Channel
+Episode: CUKTECH 10 PB100P 150W Power Bank | 10,000mAh | Real-World Test & Teardown
+Method: description
+Language: en
+Words: 263
+URL: https://www.youtube.com/watch?v=GjM5umCn9k0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Can a compact 10,000mAh power bank really power a 100W soldering iron?
+
+In this video, I put the CUKTECH 10 PB100P through a series of real-world tests before taking it completely apart to see what's inside.
+
+With a maximum combined output of 150W and a weight of just 278 grams, this compact power bank packs some impressive specifications. Let's take a closer look at its charging performance, battery cells, power conversion circuitry, and overall build quality.
+
+🔋 SPECIFICATIONS
+
+• Brand – CUKTECH  
+• Model – PB100P  
+• Battery capacity – 10,000mAh / 36Wh  
+• Maximum combined output – 150W  
+• USB-C output – Up to 120W  
+• USB-A output – Up to 33W  
+• Maximum input – 90W  
+• Measured weight – 278.1g (0.61 lbs)  
+
+🔧 WHAT'S IN THIS VIDEO
+
+• Fast charging protocol detection using the WITRN K2  
+• Input power testing, reaching approximately 86–87W  
+• FNIRSI HS-02A soldering iron test with a measured peak of 100.46W  
+• Samsung Galaxy S25 Ultra charging test  
+• Output voltage ripple measurement  
+• Complete power bank teardown  
+• Four 2,500mAh Lishen 18650 lithium-ion cells  
+• PCB inspection and component identification  
+• Fast charging controllers, MOSFETs and battery protection circuitry  
+• Reassembly and final functionality testing  
+
+The 150W figure is the manufacturer's maximum combined output rating. A simultaneous 150W load test was not performed in this video.
+
+What do you think of the CUKTECH 10 and its internal design? Would you use one?
+
+Let me know in the comments below!
+
+Thanks for watching and supporting Creative Channel!
+
+
+#CUKTECH #CUKTECH10 #PB100P #PowerBank #Teardown #150W #FastCharging #Electronics #CreativeChannel
